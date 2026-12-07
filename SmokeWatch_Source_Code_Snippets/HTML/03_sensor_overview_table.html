@@ -1,0 +1,43 @@
+<section class="panel" id="sensors">
+
+            <div class="panel-heading">
+
+                <div>
+                    <h2>Sensor Overview</h2>
+                    <p>Smoke levels and device status by location</p>
+                </div>
+
+                <button class="outline" id="refreshBtn">
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sensor ID</th>
+                            <th>Location</th>
+                            <th>Smoke level</th>
+                            <th>Temperature</th>
+                            <th>Status</th>
+                            <th>Last reading</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="sensorTable"></tbody>
+
+                </table>
+
+            </div>
+
+            <div class="legend">
+                <span><i class="dot green"></i> Normal</span>
+                <span><i class="dot red"></i> Alert</span>
+                <span><i class="dot gray"></i> Offline</span>
+            </div>
+
+        </section>

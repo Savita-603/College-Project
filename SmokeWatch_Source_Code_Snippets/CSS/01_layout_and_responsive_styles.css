@@ -1,0 +1,42 @@
+/* Dashboard page layout */
+.dashboard-page {
+    margin: 0;
+    background: #f4f7fb;
+    color: #172033;
+    font-family: Inter, Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Login page layout */
+.login-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101d35, #263f60);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 760px) {
+    .dashboard-page {
+        display: block;
+    }
+
+    .sidebar {
+        width: auto;
+        padding: 14px;
+        display: block;
+    }
+
+    .sidebar nav {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    main {
+        padding: 20px 14px;
+    }
+}
